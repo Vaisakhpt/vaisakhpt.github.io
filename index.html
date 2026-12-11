@@ -1,149 +1,75 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Vaisakh Manojkumar PT, Python and Django backend developer in Kozhikode, India. Projects, engineering notes, and contact links.">
-<meta name="theme-color" content="#112a24">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Vaisakh Manojkumar PT, a Python and Django backend developer in Kozhikode. Explore ZecPath and my Django projects.">
+<meta name="theme-color" content="#f7f7fc">
 <title>Vaisakh Manojkumar PT | Python Backend Developer</title>
 <style>
-:root{color-scheme:light;--paper:#f6f8f5;--white:#fff;--ink:#152a23;--muted:#475c52;--dark:#112a24;--accent:#275c47;--lime:#dff7ac;--line:#d9e3da}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:inherit;text-underline-offset:.22em}
-a:focus-visible{outline:3px solid #507d43;outline-offset:5px}
-.wrap{width:min(68rem,calc(100% - 3rem));margin-inline:auto}
-.skip{position:absolute;top:-9rem;left:1rem;background:var(--white);color:var(--ink);padding:.6rem;z-index:5}
-.skip:focus{top:.5rem}
-.mast{background:var(--dark);color:#f8fcf7}
-nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.25rem 0;border-bottom:1px solid #3b5149}
-.brand{font-weight:750;text-decoration:none;display:flex;align-items:center;gap:.65rem}
-.mark{border:1px solid #759189;border-radius:.4rem;padding:.07rem .4rem;color:var(--lime);font:700 .85rem/1.8 ui-monospace,monospace}
-nav ul{margin:0;padding:0;display:flex;gap:clamp(.65rem,3vw,1.8rem);list-style:none}
-nav li a{text-decoration:none;color:#e0ebe3;font-size:.9rem}
-nav li a:hover{text-decoration:underline}
-.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;padding:clamp(3rem,8vw,6rem) 0}
-.kicker,.lab{font:650 .82rem/1.5 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}
-.hero .kicker{color:#cce6c7}
-h1,h2,h3,p{margin-top:0}
-h1{font-size:clamp(2.8rem,6.2vw,5.35rem);line-height:1.02;letter-spacing:-.067em;margin-bottom:1.15rem;max-width:12ch}
-.role{font-size:clamp(1.12rem,2.4vw,1.42rem);font-weight:700;margin-bottom:.55rem;color:var(--lime)}
-.lead{max-width:32rem;color:#d8e7dd;margin-bottom:1.35rem}
-.actions{display:flex;flex-wrap:wrap;gap:.7rem}
-.button,.outline{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:.5rem .9rem;border-radius:.45rem;font-weight:700;text-decoration:none}
-.button{background:var(--lime);color:#14291a}
-.button:hover{background:#eeffd0}
-.outline{border:1px solid #83a196;color:inherit}
-.outline:hover{background:#ffffff12}
-.panel{border:1px solid #49635a;border-radius:.85rem;background:#19362f;padding:1.15rem;min-width:0}
-.panel .lab{color:#c9decd;margin:0 0 .9rem;display:block}
-.flow{display:grid;gap:.5rem;list-style:none;padding:0;margin:0}
-.flow li{display:flex;align-items:center;justify-content:space-between;gap:.6rem;background:#203f36;border:1px solid #527065;padding:.55rem .7rem;border-radius:.35rem}
-.flow-label{font-weight:650;line-height:1.3}
-.flow small{color:#c3dbcb;font: .8rem/1.4 ui-monospace,monospace;text-align:right}
-.content{padding:clamp(2.3rem,6vw,4.5rem) 0}
-.content .kicker{color:var(--accent);margin-bottom:.55rem}
-h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.04em;margin-bottom:1rem}
-h3{font-size:1.25rem;line-height:1.22;margin-bottom:.6rem;letter-spacing:-.025em}
-p{margin-bottom:1rem}
-.feature{display:grid;grid-template-columns:1.35fr 1fr;gap:1.75rem;background:var(--white);border:1px solid var(--line);border-radius:.8rem;padding:clamp(1.15rem,4vw,2.2rem)}
-.feature h3{font-size:clamp(1.6rem,3vw,2.2rem)}
-.feature p,.card p,.contact p{color:var(--muted)}
-.feature ul{padding-left:1.2rem;margin:0 0 1.25rem}
-.feature li{margin-bottom:.4rem}
-.link{color:#19553c;font-weight:750;text-decoration-thickness:.1em}
-.results{display:grid;gap:.7rem;align-content:start}
-.stat{border:1px solid var(--line);border-radius:.5rem;padding:.7rem 1rem;background:#eef5ed}
-.stat strong{font-size:1.5rem;letter-spacing:-.035em;display:block;line-height:1.2}
-.stat span{font-size:.875rem;color:#385346}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
-.card{border:1px solid var(--line);border-radius:.75rem;background:var(--white);padding:1.25rem}
-.card .lab{color:var(--accent);margin-bottom:.55rem}
-.stack{display:flex;flex-wrap:wrap;list-style:none;gap:.6rem;margin:1.2rem 0 0;padding:0}
-.stack li{border:1px solid var(--line);border-radius:.35rem;padding:.3rem .65rem;background:var(--white);font-size:.875rem}
-.contact{border-top:1px solid var(--line);padding-top:1.75rem;margin-top:2.2rem;display:flex;align-items:end;justify-content:space-between;gap:1rem}
-.contact p{margin:0}
-.contact-links{display:flex;flex-wrap:wrap;gap:1rem}
-footer{border-top:1px solid var(--line);color:var(--muted);font-size:.875rem;padding:1.2rem 0}
-@media(max-width:740px){.hero,.feature{grid-template-columns:1fr;gap:1.4rem}.hero{padding:3rem 0}.wrap{width:min(100% - 2rem,68rem)}.contact{align-items:start;flex-direction:column}}
-@media(max-width:500px){.grid{grid-template-columns:1fr}.brand .name{display:none}nav{padding:.9rem 0}}
+:root{--ink:#191927;--muted:#545466;--violet:#5348bf;--line:#e7e6ef;--white:#fff;--bg:#f1f1f9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-underline-offset:.22em}a:focus-visible{outline:3px solid #6152ce;outline-offset:4px}h1,h2,h3,p{margin:0}svg{display:block;width:100%;height:auto}.shell{max-width:1240px;margin:28px auto;background:var(--white);border:1px solid #e2e0ef;border-radius:25px;overflow:hidden;box-shadow:0 22px 68px #30296514}.wrap{width:min(1090px,calc(100% - 64px));margin:auto}.skip{position:absolute;left:1rem;top:-5rem;z-index:2;background:white;padding:.65rem}.skip:focus{top:1rem}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:70px}.brand{display:inline-flex;gap:.65rem;align-items:center;text-decoration:none;font-weight:760;letter-spacing:-.025em}.spark{color:#5540d1;font-size:1.36rem;line-height:1}.top nav{display:flex;flex-wrap:wrap;gap:clamp(.75rem,3vw,1.65rem)}.top nav a{font-size:.9rem;text-decoration:none;color:#444258}.top nav a:hover{text-decoration:underline}
+.cover{height:clamp(112px,17vw,200px);background:radial-gradient(ellipse at 74% -22%,#f8b4ef 0%,#f7dcf9 29%,transparent 61%),radial-gradient(ellipse at 32% 110%,#6d62ee 0%,#b6a8fc 34%,transparent 67%),linear-gradient(105deg,#eef1ff 5%,#ddd6ff 56%,#ffeafe 96%);border-bottom:1px solid #efebff}
+.profile{display:grid;grid-template-columns:172px minmax(245px,1fr) auto;column-gap:clamp(1.2rem,3vw,2.4rem);align-items:end;padding-bottom:1.6rem}.avatar{margin-top:-63px;position:relative;aspect-ratio:1;overflow:hidden;border-radius:30%;border:5px solid #fff;background:radial-gradient(circle at 24% 18%,#f5d2f5,transparent 56%),linear-gradient(150deg,#e4e1ff,#b6a7ee);display:grid;place-items:center;color:#3d306e;font-weight:800;font-size:clamp(1.6rem,4vw,3.15rem);letter-spacing:-.1em}.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.identity{padding-top:1.15rem}.identity h1{font-size:clamp(1.75rem,3.4vw,2.45rem);line-height:1.08;letter-spacing:-.052em;font-weight:790}.role{margin-top:.5rem;font-weight:650}.place{color:var(--muted);font-size:.9rem}.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.9rem}.button{display:inline-flex;align-items:center;min-height:42px;border:1px solid #d8d5e8;border-radius:9px;padding:.38rem .85rem;font-size:.9rem;font-weight:670;text-decoration:none;background:#fff}.primary{color:white;background:#242238;border-color:#242238}.button:hover{box-shadow:0 0 0 2px #a99df16e}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;margin:0 0 .35rem;align-self:end}.stats div{min-width:72px}.stats dt{font-size:.85rem;color:var(--muted)}.stats dd{margin:0;font-weight:780;font-size:1.65rem;letter-spacing:-.06em}
+.subnav{border-bottom:1px solid var(--line);display:flex;gap:1.5rem}.subnav a{display:inline-block;padding:.55rem .05rem .7rem;color:#4c4a5d;text-decoration:none;font-size:.9rem}.subnav a:first-child{border-bottom:2px solid #27243b;color:#25213a;font-weight:730}.subnav a:hover{text-decoration:underline}
+.work{padding:1.65rem 0 2.4rem}.work h2,.section h2{font-size:clamp(1.4rem,2.6vw,1.8rem);letter-spacing:-.045em;line-height:1.2;margin-bottom:.9rem}.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.9rem,2vw,1.4rem)}.card{min-width:0}.art{border-radius:17px;overflow:hidden;aspect-ratio:1.53;display:grid;align-items:center}.art svg{overflow:visible}.a1{background:#dce7ff}.a2{background:#ede5f8}.a3{background:#dff1ec}
+.card h3{font-size:1.12rem;letter-spacing:-.024em;margin:.7rem 0 .18rem;line-height:1.3}.tag{color:var(--violet);font-size:.84rem;font-weight:660}.card .summary{margin:.43rem 0 .65rem;color:var(--muted);font-size:.925rem}.card a,.section a{color:#4739ad;font-weight:670}.note{margin-top:1.45rem;border:1px solid var(--line);padding:.85rem 1rem;border-radius:12px;background:#fbfaff;color:#3c394f}.note summary{font-weight:690;cursor:pointer}.note ul{margin:.6rem 0 .2rem;padding-left:1.2rem}
+.section{border-top:1px solid var(--line);padding:1.7rem 0 2rem}.section p{max-width:68ch;color:var(--muted)}.chips{display:flex;flex-wrap:wrap;gap:.48rem;list-style:none;margin:1rem 0 0;padding:0}.chips li{padding:.25rem .65rem;background:#f5f3ff;color:#3f3670;border-radius:20px;border:1px solid #eae4ff;font-size:.85rem}.contact{display:flex;gap:1.2rem;justify-content:space-between;align-items:center}.contact-links{display:flex;flex-wrap:wrap;gap:1rem}.foot{border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);padding:1rem 0}
+@media(max-width:1260px){.shell{margin:18px}}@media(max-width:760px){.wrap{width:calc(100% - 36px)}.profile{grid-template-columns:112px minmax(0,1fr);align-items:start;column-gap:.95rem}.avatar{margin-top:-39px}.stats{grid-column:2;margin-top:.9rem;justify-self:start;gap:1.3rem}.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.top{min-height:60px}.contact{align-items:start;flex-direction:column}}
+@media(max-width:480px){.shell{margin:0;border:0;border-radius:0}.wrap{width:calc(100% - 32px)}.top nav{gap:.8rem}.top nav a{font-size:.85rem}.profile{grid-template-columns:78px minmax(0,1fr)}.avatar{margin-top:-28px;border-width:3px}.identity h1{font-size:1.55rem}.identity{padding-top:.7rem}.stats{grid-column:1/-1;margin-top:.9rem}.projects{grid-template-columns:1fr;gap:1.55rem}.work{padding-top:1.35rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
-<body>
-<a class="skip" href="#projects">Skip to projects</a>
-<header class="mast" id="top">
-<div class="wrap">
-<nav aria-label="Main navigation">
-<a class="brand" aria-label="Vaisakh, home" href="#top"><span class="mark" aria-hidden="true">VP</span><span class="name">Vaisakh PT</span></a>
-<ul><li><a href="#projects">Projects</a></li><li><a href="#stack">Toolkit</a></li><li><a href="#contact">Contact</a></li></ul>
-</nav>
-<div class="hero">
-<div>
-<p class="kicker">Kozhikode, Kerala · India</p>
-<h1>Vaisakh Manojkumar PT</h1>
-<p class="role">Python Backend Developer</p>
-<p class="lead">I build REST APIs and database-backed applications with Django. I recently completed a backend internship at Zecser Business LLP, where I worked on ZecPath, a recruitment platform.</p>
-<div class="actions"><a class="button" href="#projects">See my projects</a><a class="outline" href="https://github.com/Vaisakhpt">GitHub profile</a></div>
-</div>
-<div class="panel">
-<p class="lab">ZecPath · Backend stack</p>
-<ul class="flow">
-<li><span class="flow-label">REST API</span><small>Django REST Framework</small></li>
-<li><span class="flow-label">Data access</span><small>Django ORM · SQLite</small></li>
-<li><span class="flow-label">Background tasks</span><small>Celery · Redis</small></li>
-<li><span class="flow-label">Deployment</span><small>AWS EC2 · Nginx</small></li>
-</ul>
-</div>
-</div>
-</div>
-</header>
-<main id="projects" class="wrap content">
-<p class="kicker">Portfolio</p>
-<h2>Selected projects</h2>
-<article class="feature" aria-labelledby="zecpath">
-<div>
-<p class="kicker">Internship project · Zecser Business LLP</p>
-<h3 id="zecpath">ZecPath</h3>
-<p>A recruitment platform backend for candidates and employers. My work included:</p>
-<ul>
-<li>Built APIs for jobs and applications, with JWT authentication and role-based access.</li>
-<li>Worked on résumé parsing and matching, background tasks, and payment verification.</li>
-<li>Deployed the Django backend to AWS EC2 with Nginx and Gunicorn.</li>
-</ul>
-<a class="link" href="https://api.vaisakhwala.in/api/docs/">View Swagger API demo</a>
-</div>
-<div class="results" aria-label="Project results">
-<div class="stat"><strong>5 to 4</strong><span>Database queries on the candidate dashboard</span></div>
-<div class="stat"><strong>393 requests</strong><span>Zero failures in a local Locust load test</span></div>
-<div class="stat"><strong>6 tests</strong><span>Passed in a local integration and workflow test run</span></div>
-</div>
-</article>
-<div class="grid">
+<body><a class="skip" href="#work">Skip to projects</a>
+<div class="shell" id="top">
+<header><div class="wrap top"><a class="brand" href="#top"><span class="spark" aria-hidden="true">✦</span>Vaisakh PT</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div>
+<div class="cover" aria-hidden="true"></div>
+<div class="wrap profile">
+<div class="avatar" aria-hidden="true"><span>VP</span></div>
+<div class="identity"><h1>Vaisakh Manojkumar PT</h1><p class="role">Python Backend Developer</p><p class="place">Kozhikode, Kerala, India</p><div class="actions"><a class="button primary" href="#contact">Get in touch</a><a class="button" href="https://github.com/Vaisakhpt">GitHub</a></div></div>
+<dl class="stats" aria-label="Portfolio highlights"><div><dt>Projects</dt><dd>3</dd></div><div><dt>Focus</dt><dd>Django</dd></div></dl>
+</div></header>
+<main class="wrap">
+<nav class="subnav" aria-label="Portfolio sections"><a href="#work">Selected work</a><a href="#about">About &amp; skills</a></nav>
+<section class="work" id="work" aria-labelledby="work-heading"><h2 id="work-heading">Selected work</h2>
+<div class="projects">
 <article class="card">
-<p class="lab">Django project</p>
-<h3>Customer Management System</h3>
-<p>Manage customers, products, and orders with Django authentication, database models, search, and filtering.</p>
-<a class="link" href="https://github.com/Vaisakhpt/Customer-Management-System-Django">View customer management source</a>
+<div class="art a1"><svg aria-hidden="true" viewBox="0 0 330 215">
+<rect x="34" y="28" width="262" height="159" rx="15" fill="#202b53"/><rect x="43" y="37" width="244" height="141" rx="9" fill="#303d6d"/>
+<circle cx="55" cy="48" r="3" fill="#a4b5fc"/><circle cx="65" cy="48" r="3" fill="#a4b5fc"/><circle cx="75" cy="48" r="3" fill="#a4b5fc"/>
+<g fill="#eef2ff"><rect x="54" y="62" width="222" height="28" rx="5"/><rect x="54" y="96" width="222" height="28" rx="5"/><rect x="54" y="130" width="222" height="28" rx="5"/></g>
+<g font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#283361"><text x="65" y="80">GET</text><text x="65" y="114">GET</text><text x="65" y="148">API</text><text x="102" y="80">Candidate dashboard</text><text x="102" y="114">Recommended jobs</text><text x="102" y="148">Applications</text></g>
+<path d="M226 76h34M226 110h34M226 144h34" stroke="#a3acec" stroke-width="5" stroke-linecap="round"/>
+</svg></div>
+<h3>ZecPath</h3><p class="tag">Internship · Django REST Framework</p><p class="summary">Recruitment platform APIs for jobs, applications, and résumé matching. Deployed on AWS EC2.</p><a href="https://api.vaisakhwala.in/api/docs/">View Swagger demo</a>
 </article>
 <article class="card">
-<p class="lab">Django project</p>
-<h3>Exam Management System</h3>
-<p>Manage exams and questions, accept submissions, calculate scores, and store results in SQLite.</p>
-<a class="link" href="https://github.com/Vaisakhpt/exam-management-system-django">View exam management source</a>
+<div class="art a2"><svg aria-hidden="true" viewBox="0 0 330 215">
+<rect x="33" y="27" width="264" height="161" rx="14" fill="#4c3d66"/><rect x="42" y="36" width="246" height="143" rx="8" fill="#faf7ff"/><rect x="42" y="36" width="62" height="143" rx="8" fill="#372c51"/>
+<rect x="53" y="54" width="38" height="6" rx="3" fill="#dfcafa"/><path d="M53 77h36m-36 14h29m-29 14h34m-34 14h24" stroke="#ae9bc7" stroke-width="3" stroke-linecap="round"/>
+<text x="117" y="60" fill="#3c3154" font-family="system-ui,sans-serif" font-weight="750" font-size="13">Customer management</text>
+<g fill="#e6dbf4"><rect x="117" y="72" width="49" height="20" rx="5"/><rect x="171" y="72" width="49" height="20" rx="5"/><rect x="225" y="72" width="49" height="20" rx="5"/></g>
+<g fill="#48365b" font-family="system-ui,sans-serif" font-size="8" font-weight="650"><text x="121" y="85">Customers</text><text x="176" y="85">Products</text><text x="232" y="85">Orders</text></g>
+<rect x="117" y="101" width="157" height="65" rx="4" fill="#efe7f7"/><path d="M127 113h40m-40 12h131m-131 12h131m-131 12h131" stroke="#ac97c4" stroke-width="2.5" stroke-linecap="round"/>
+</svg></div>
+<h3>Customer Management System</h3><p class="tag">Personal project · Django</p><p class="summary">Manage customers, products, and orders with authentication, search, and filtering.</p><a href="https://github.com/Vaisakhpt/Customer-Management-System-Django">View source code</a>
+</article>
+<article class="card">
+<div class="art a3"><svg aria-hidden="true" viewBox="0 0 330 215">
+<rect x="45" y="33" width="198" height="144" rx="12" fill="#246458"/><rect x="52" y="40" width="184" height="130" rx="7" fill="#f4fdf9"/>
+<text x="65" y="64" fill="#27594f" font-family="system-ui,sans-serif" font-size="13" font-weight="750">Exam submission</text>
+<rect x="65" y="76" width="158" height="23" rx="5" fill="#d5ede4"/><path d="M74 87h105" stroke="#5d9788" stroke-width="4" stroke-linecap="round"/>
+<g fill="#8abfb1"><circle cx="72" cy="111" r="4"/><circle cx="72" cy="126" r="4"/><circle cx="72" cy="141" r="4"/></g><path d="M84 111h76m-76 15h62m-62 15h76" stroke="#b3d4c8" stroke-width="4" stroke-linecap="round"/>
+<rect x="204" y="104" width="83" height="61" rx="10" fill="#327a69"/><circle cx="223" cy="125" r="8" fill="#96dbbf"/><path d="m219 125 3 3 5-6" stroke="#22574a" stroke-width="1.6" fill="none"/><text x="214" y="151" fill="#fff" font-family="system-ui,sans-serif" font-size="11" font-weight="750">Score saved</text>
+</svg></div>
+<h3>Exam Management System</h3><p class="tag">Personal project · Django</p><p class="summary">Accept exam submissions, calculate scores, and store results in SQLite.</p><a href="https://github.com/Vaisakhpt/exam-management-system-django">View source code</a>
 </article>
 </div>
-<section class="content" id="stack" aria-labelledby="toolkit">
-<p class="kicker">Tools I’ve used</p>
-<h2 id="toolkit">Backend toolkit</h2>
-<ul class="stack"><li>Python</li><li>Django</li><li>Django REST Framework</li><li>REST APIs</li><li>Django ORM</li><li>SQLite</li><li>JWT</li><li>Celery</li><li>Redis</li><li>AWS EC2 &amp; S3</li><li>Git</li><li>API testing</li></ul>
+<details class="note"><summary>ZecPath testing and performance notes</summary><ul><li>Reduced candidate dashboard database queries from 5 to 4.</li><li>Ran a local Locust load test: 393 requests, zero failures.</li><li>Passed 6 tests in a local integration and workflow run.</li></ul></details>
 </section>
-<section class="contact" id="contact">
-<div><p class="kicker">Contact</p><h2>Let’s connect</h2><p>I’m looking for entry-level Python and Django backend roles.</p></div>
-<div class="contact-links"><a class="link" href="https://www.linkedin.com/in/vaisakhpt/">Message me on LinkedIn</a><a class="link" href="https://github.com/Vaisakhpt">Find me on GitHub</a></div>
-</section>
-</main>
-<footer><div class="wrap">Vaisakh Manojkumar PT</div></footer>
-</body>
-</html>
+<section class="section" id="about"><h2>About &amp; skills</h2><p>I’m a B.Tech Computer Science and Engineering graduate focused on Python and Django backend development. During my internship at Zecser Business LLP, I built APIs and worked on authentication, résumé matching, background tasks, and payment verification in ZecPath.</p>
+<ul class="chips" aria-label="Backend toolkit"><li>Python</li><li>Django</li><li>Django REST Framework</li><li>REST APIs</li><li>Django ORM</li><li>SQLite</li><li>JWT</li><li>Celery</li><li>Redis</li><li>AWS EC2 &amp; S3</li><li>Git</li><li>API testing</li></ul></section>
+<section class="section contact" id="contact"><div><h2>Let’s connect</h2><p>I’m looking for entry-level Python and Django backend roles.</p></div><div class="contact-links"><a href="https://www.linkedin.com/in/vaisakhpt/">LinkedIn</a><a href="https://github.com/Vaisakhpt">GitHub</a></div></section>
+</main><footer class="foot"><div class="wrap">Vaisakh Manojkumar PT</div></footer>
+</div></body></html>
